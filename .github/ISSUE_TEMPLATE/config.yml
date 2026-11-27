@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: PalCalculator Privacy Policy
+    url: https://palcalculator.com/privacy/
+    about: Read how browser-local calculator data, analytics, and privacy requests are handled.
+  - name: PalCalculator Terms of Use
+    url: https://palcalculator.com/terms/
+    about: Read the service terms, acceptable-use rules, and fan-site disclaimer.

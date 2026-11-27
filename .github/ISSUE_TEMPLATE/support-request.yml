@@ -1,0 +1,43 @@
+name: PalCalculator support request
+description: Report a site issue, data correction, privacy question, or advertising concern.
+title: "[Support]: "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contacting PalCalculator. This form creates a public GitHub issue.
+        Do NOT include passwords, tokens, payment details, save files, full Palbox exports, or other sensitive personal information.
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: What do you need help with?
+      options:
+        - Data correction
+        - Broken page or calculator issue
+        - Privacy question or request
+        - Advertising concern
+        - Other site support
+    validations:
+      required: true
+  - type: input
+    id: page_url
+    attributes:
+      label: Relevant page URL
+      description: Paste the PalCalculator page URL, if applicable.
+      placeholder: https://palcalculator.com/...
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, and what should we review?
+      description: Include the Pal name, game version, current result, expected result, source link, or reproduction steps when relevant. Do not include sensitive information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_notice
+    attributes:
+      label: Public-post notice
+      options:
+        - label: I understand this request will be public and contains no sensitive or personal information.
+          required: true
